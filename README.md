@@ -1,14 +1,19 @@
 # Secure Local Credential Vault (CS7530 Project)
 
 Author: Zac Kandell
+
 Course: CS7530 - Advance Cryptography
+
 Instructor: Dr. Xinyue Zhang
 
 
 
 ## Project Structure
 
-
+- vault_core.py: Cryptographic primitives: Argon2id, CSPRNG, key/salt generation, AES-256-GCM, PasswordGenerator
+- vault_model.py: Domain layer that manages the vault and credentials.
+- vault_gui.py: Tkinter desktop application to interact with the vault.
+- benchmark_suite.py: Benchmarking script used to measure performance and ensure functionality
 
 ## Requirements and Setup
 
